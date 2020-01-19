@@ -1,11 +1,11 @@
-update files:
+Dowload configuration files from Firebase settings.update files:
 
-IOS:
-\ios\Runner\GoogleService-Info.plist
+**IOS:**
+`\ios\Runner\GoogleService-Info.plist`
 
-Android:
-\android\app\google-services.json
+**Android:**
+`\android\app\google-services.json`
 
-dowload configuration files from Firebase settings.
+
 
 
