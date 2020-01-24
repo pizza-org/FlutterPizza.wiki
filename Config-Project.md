@@ -8,7 +8,7 @@
 **Android:**
 `\android\app\google-services.json`
 
-    Copy in the above files the content from each file downloaded.
+    Copy in the above files, the content from firebase files downloaded.
 
 
 3) Create the next file:
