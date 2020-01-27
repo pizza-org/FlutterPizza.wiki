@@ -85,7 +85,7 @@ with the configuration available on
 5) Run the Project:
     **VSCODE**
     * connect your Mobile via USB to your computer.
-    * Run the project pressing f5 on the keyboard.
+    * Run the project pressing `F5` on the keyboard.
     * select `Dart & Flutter` from the list.
     * wait until the app runs on your mobile device.
     
