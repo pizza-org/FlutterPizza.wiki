@@ -5,8 +5,12 @@
 **IOS:**
 `ios/Runner/GoogleService-Info.plist`
 
+```touch ios/Runner/GoogleService-Info.plist```
+
 **Android:**
 `android/app/google-services.json`
+
+```touch android/app/google-services.json```
 
     Copy in the above files, the content from firebase files downloaded.
 
