@@ -2,14 +2,10 @@
 
 2) create the next files: 
 
-**IOS:**
-`ios/Runner/GoogleService-Info.plist`
-
+**IOS:** execute the command:
 ```touch ios/Runner/GoogleService-Info.plist```
 
-**Android:**
-`android/app/google-services.json`
-
+**Android:** execute the command:
 ```touch android/app/google-services.json```
 
     Copy in the above files, the content from firebase files downloaded.
@@ -86,3 +82,10 @@
 with the configuration available on 
 `\ios\Runner\GoogleService-Info.plist`
 
+5) Run the Project:
+    **VSCODE**
+    * connect your Mobile via USB to your computer.
+    * Run the project pressing f5 on the keyboard.
+    * select `Dart & Flutter` from the list.
+    * wait until the app runs on your mobile device.
+    
