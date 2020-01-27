@@ -1,18 +1,18 @@
 1) Dowload configuration files from Firebase settings.
 
-2) create files: 
+2) create the next files: 
 
 **IOS:**
-`\ios\Runner\GoogleService-Info.plist`
+`ios/Runner/GoogleService-Info.plist`
 
 **Android:**
-`\android\app\google-services.json`
+`android/app/google-services.json`
 
     Copy in the above files, the content from firebase files downloaded.
 
 
 3) Create the next file:
-`\ios\Runner\Info.plist`
+`ios/Runner/Info.plist`
 
 ```<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
